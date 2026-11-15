@@ -3,8 +3,8 @@
   "envelope": "123e4567-e89b-12d3-a456-426614174000",
   "cover_address": {
       "name":"John Doe",
-      "street":"Pieter Zeemanweg 175",
-      "postal_code":"3316GZ",
+      "street":"Singel 344",
+      "postal_code":"3311HL",
       "city":"DORDRECHT",
       "country":"Nederland",
       "blanco_page":false
